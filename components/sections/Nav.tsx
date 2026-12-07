@@ -80,27 +80,8 @@ export default function Nav() {
 
             {/* Dropdown Mega-Menu */}
             {collectionOpen && (
-              <div
-                style={{
-                  position: "absolute",
-                  top: "100%",
-                  left: "-60px",
-                  paddingTop: "14px",
-                  zIndex: 1000,
-                }}
-              >
-                <div
-                  style={{
-                    width: "720px",
-                    background: "rgba(10, 10, 10, 0.98)",
-                    backdropFilter: "blur(24px)",
-                    WebkitBackdropFilter: "blur(24px)",
-                    border: "1px solid var(--dark3)",
-                    borderTop: "2px solid var(--gold)",
-                    boxShadow: "0 28px 60px rgba(0,0,0,0.85)",
-                    padding: "26px 30px",
-                  }}
-                >
+              <div className="nav-mega-menu">
+                <div className="nav-mega-menu-card">
                   <div
                     style={{
                       display: "flex",
@@ -402,18 +383,7 @@ export default function Nav() {
           <button
             onClick={() => setSearchOpen(true)}
             aria-label="Search"
-            style={{
-              background: "none",
-              border: "1px solid var(--dark4)",
-              color: "var(--gold)",
-              width: "36px",
-              height: "36px",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              cursor: "pointer",
-              flexShrink: 0,
-            }}
+            className="nav-icon-btn"
             title="Search Timepieces"
           >
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -425,18 +395,7 @@ export default function Nav() {
           {/* Size Guide Trigger - Desktop only */}
           <button
             onClick={() => setSizeGuideOpen(true)}
-            style={{
-              background: "none",
-              border: "1px solid var(--dark4)",
-              color: "var(--muted)",
-              padding: "0 10px",
-              height: "36px",
-              fontSize: "13px",
-              letterSpacing: ".12em",
-              textTransform: "uppercase",
-              cursor: "pointer",
-            }}
-            className="nav-btn-desktop-only"
+            className="nav-text-btn nav-btn-desktop-only"
             title="Size Guide"
           >
             Size Guide
@@ -445,41 +404,14 @@ export default function Nav() {
           {/* Wishlist Link */}
           <Link
             href="/wishlist"
-            style={{
-              position: "relative",
-              border: "1px solid var(--dark4)",
-              color: "var(--gold)",
-              width: "36px",
-              height: "36px",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              textDecoration: "none",
-              flexShrink: 0,
-            }}
+            className="nav-icon-btn"
             title="Wishlist"
           >
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l8.72-8.72 1.06-1.06a5.5 5.5 0 000-7.78z" />
             </svg>
             {wishlistCount > 0 && (
-              <span
-                style={{
-                  position: "absolute",
-                  top: "-4px",
-                  right: "-4px",
-                  background: "var(--gold)",
-                  color: "var(--black)",
-                  fontSize: "13px",
-                  fontWeight: 700,
-                  width: "14px",
-                  height: "14px",
-                  borderRadius: "50%",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                }}
-              >
+              <span className="nav-badge-count">
                 {wishlistCount}
               </span>
             )}
@@ -488,41 +420,14 @@ export default function Nav() {
           {/* Compare Link - Desktop only */}
           <Link
             href="/compare"
-            style={{
-              position: "relative",
-              border: "1px solid var(--dark4)",
-              color: "var(--gold)",
-              width: "36px",
-              height: "36px",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
-              textDecoration: "none",
-            }}
-            className="nav-btn-desktop-only"
+            className="nav-icon-btn nav-btn-desktop-only"
             title="Compare Timepieces"
           >
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
             </svg>
             {compareCount > 0 && (
-              <span
-                style={{
-                  position: "absolute",
-                  top: "-4px",
-                  right: "-4px",
-                  background: "var(--gold)",
-                  color: "var(--black)",
-                  fontSize: "13px",
-                  fontWeight: 700,
-                  width: "14px",
-                  height: "14px",
-                  borderRadius: "50%",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                }}
-              >
+              <span className="nav-badge-count">
                 {compareCount}
               </span>
             )}
@@ -532,18 +437,7 @@ export default function Nav() {
           {user ? (
             <Link
               href="/account"
-              className="nav-btn-desktop-only"
-              style={{
-                border: "1px solid var(--gold-dk)",
-                color: "var(--gold)",
-                padding: "8px 12px",
-                fontSize: "13px",
-                letterSpacing: ".12em",
-                textTransform: "uppercase",
-                textDecoration: "none",
-                alignItems: "center",
-                gap: "6px",
-              }}
+              className="nav-text-btn nav-text-btn--accent nav-btn-desktop-only"
             >
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2M12 11a4 4 0 100-8 4 4 0 000 8z" />
@@ -553,17 +447,7 @@ export default function Nav() {
           ) : (
             <button
               onClick={() => setAuthOpen(true, "login")}
-              className="nav-btn-desktop-only"
-              style={{
-                background: "none",
-                border: "1px solid var(--dark4)",
-                color: "var(--muted)",
-                padding: "8px 12px",
-                fontSize: "13px",
-                letterSpacing: ".12em",
-                textTransform: "uppercase",
-                cursor: "pointer",
-              }}
+              className="nav-text-btn nav-btn-desktop-only"
               title="Sign In / Register"
             >
               Sign In

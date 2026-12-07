@@ -6,6 +6,7 @@ import CollectorInvite from "@/components/ui/CollectorInvite";
 import AuthModal from "@/components/ui/AuthModal";
 import AnalyticsTracker from "@/components/ui/AnalyticsTracker";
 import Toast from "@/components/ui/Toast";
+import Cart from "@/components/sections/Cart";
 
 export const metadata: Metadata = {
   title: "FYNEKINGS INT LTD — Timepieces Redefined",
@@ -34,6 +35,7 @@ export default function RootLayout({
         <CookieConsent />
         <CollectorInvite />
         <AuthModal />
+        <Cart />
         <Toast />
       </body>
     </html>
