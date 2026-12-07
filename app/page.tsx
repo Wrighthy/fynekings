@@ -3,7 +3,6 @@
 import { useEffect } from "react";
 import Ticker from "@/components/ui/Ticker";
 import Nav from "@/components/sections/Nav";
-import Cart from "@/components/sections/Cart";
 import Hero from "@/components/sections/Hero";
 import BrandStrip from "@/components/sections/BrandStrip";
 import BestSellers from "@/components/sections/BestSellers";
@@ -30,13 +29,12 @@ export default function Home() {
   return (
     <>
       <Ticker />
-      <Cart />
       <Nav />
       <Hero />
       <BrandStrip />
       <BestSellers />
       <Countdown />
-      <ARTryOn />
+      { /* <ARTryOn /> */}
       <Reviews />
       <Education />
       <Newsletter />
