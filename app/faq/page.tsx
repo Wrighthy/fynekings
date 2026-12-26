@@ -34,13 +34,13 @@ const FAQS: FAQItem[] = [
   },
   {
     category: "Warranty & Servicing",
-    q: "What does the 5-Year Fynekings International Warranty cover?",
-    a: "Our 5-Year Guarantee covers mechanical movement accuracy, internal component defects, and water resistance seal integrity. It includes one complimentary movement overhaul at year 3.",
+    q: "What does the 2-Year Fynekings International Warranty cover?",
+    a: "Our 2-Year Guarantee covers mechanical movement accuracy, internal component defects, and water resistance seal integrity. It includes one complimentary movement overhaul at year 3.",
   },
   {
     category: "Warranty & Servicing",
     q: "How do I send my watch for routine servicing?",
-    a: "You may drop off your watch directly at our Victoria Island gallery or request a complimentary insured pickup box through our concierge service.",
+    a: "You may drop off your watch directly at our Lagos Island gallery or request a complimentary insured pickup box through our concierge service.",
   },
   {
     category: "Customization & Bespoke",

@@ -438,9 +438,12 @@ function CheckoutContent() {
                 <span>-{fmt(discountAmount)}</span>
               </div>
             )}
-            <div style={{ display: "flex", justifyContent: "space-between" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", gap: "12px" }}>
               <span>Insured Express Shipping</span>
-              <span style={{ color: "var(--gold)" }}>COMPLIMENTARY</span>
+              <span style={{ color: "var(--gold)", textAlign: "right" }}>Arranged via Courier</span>
+            </div>
+            <div style={{ fontSize: "13px", color: "var(--muted)", lineHeight: 1.5 }}>
+              A courier will contact you after checkout to discuss delivery and confirm shipping fees.
             </div>
             <div style={{ display: "flex", justifyContent: "space-between", fontSize: "1.2rem", fontFamily: "Playfair Display, serif", color: "var(--gold)", borderTop: "1px solid var(--dark4)", paddingTop: "16px", marginTop: "6px" }}>
               <span>Total Payable</span>
